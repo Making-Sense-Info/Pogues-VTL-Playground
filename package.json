@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@inseefr/trevas": "1.0.0",
+    "@inseefr/trevas": "1.1.1",
     "@making-sense/antlr-editor": "^2.9.5",
     "@making-sense/vtl-2-1-antlr-tools-ts": "1.0.4",
     "@making-sense/vtl-2-1-monaco-tools-ts": "^1.0.2",

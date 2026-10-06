@@ -86,7 +86,7 @@ export default function App() {
               Sombre
             </button>
           </div>
-          <div className="engine">@inseefr/trevas 1.0.0</div>
+          <div className="engine">@inseefr/trevas 1.1.1</div>
         </div>
       </header>
 

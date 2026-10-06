@@ -130,7 +130,7 @@
   dependencies:
     "@babel/helper-plugin-utils" "^7.29.7"
 
-"@babel/runtime@^7.14.6", "@babel/runtime@^7.21.0":
+"@babel/runtime@^7.14.6":
   version "7.29.7"
   resolved "https://registry.yarnpkg.com/@babel/runtime/-/runtime-7.29.7.tgz#12022450c45a4da6d8d8287b18a4ff2ddb23f768"
   integrity sha512-Nq8OhGWiZIZGV6hLHoyAKLLcJihP/xFeBMGJoUrxTX2psI8dCifzLhZISFb+VWS3wFMRDmCGw5R+dOySCqPLhw==
@@ -295,17 +295,17 @@
   resolved "https://registry.yarnpkg.com/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz#b21affb804cc167c133d95f45b3a1dc1323b9a87"
   integrity sha512-5ebpxr3nWMzrL/rnUI755Jkuee0bHL/Gq0WTF9lvcpv73wAp5eu8MfBUgWK9bhWvZjj7yX8etf/8tI8Ney695g==
 
-"@inseefr/trevas@1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@inseefr/trevas/-/trevas-1.0.0.tgz#0f6e8e6d1189a4ee1de33879e0dd580f12275001"
-  integrity sha512-tCGWNzEpYY5ywJc/oC3LLrv6dgefuto3AgESXMzNkafRQ9BYvqXirWRfmzBO/Z6/u5N376EYBugIV9QGvEvkGw==
+"@inseefr/trevas@1.1.1":
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/@inseefr/trevas/-/trevas-1.1.1.tgz#998e6e9e3a604d1de49dc5cc343048887b5336ba"
+  integrity sha512-BWf00XSxUw15HmkGvSajZLhFmsFBEJxd/FgqG6y+TZ42L4dZ0h0lYAjDIEbKbvfl3wGdFshDGeT/5p+wGyLb8A==
   dependencies:
-    "@making-sense/antlr4ng" "^3.0.4"
-    "@making-sense/vtl-2-1-antlr-tools-ts" "^1.0.3"
-    danfojs "^1.1.2"
-    date-fns "^2.27.0"
+    "@making-sense/antlr4ng" "^3.0.16"
+    "@making-sense/vtl-2-1-antlr-tools-ts" "^1.0.6"
+    danfojs "1.1.2"
+    date-fns "^4.4.0"
     lodash.isequal "^4.5.0"
-    rand-seed "^2.1.7"
+    rand-seed "^3.0.0"
 
 "@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.5":
   version "0.3.13"
@@ -351,12 +351,12 @@
     debug "^4.4.3"
     monaco-editor "^0.56.0"
 
-"@making-sense/antlr4ng@^3.0.16", "@making-sense/antlr4ng@^3.0.4":
+"@making-sense/antlr4ng@^3.0.16":
   version "3.0.16"
   resolved "https://registry.yarnpkg.com/@making-sense/antlr4ng/-/antlr4ng-3.0.16.tgz#13296f8c5728703b86c58149ea242f10dcd05666"
   integrity sha512-mh6VokrVIXYaVPkVd9uPMNFnYckSWXGGpRGIIWb6h1INoi53ubzazlqosapx+1LkzXGjHxBRlzP1wsmE1KwsDw==
 
-"@making-sense/vtl-2-1-antlr-tools-ts@1.0.4", "@making-sense/vtl-2-1-antlr-tools-ts@^1.0.3":
+"@making-sense/vtl-2-1-antlr-tools-ts@1.0.4", "@making-sense/vtl-2-1-antlr-tools-ts@^1.0.6":
   version "1.0.4"
   resolved "https://registry.yarnpkg.com/@making-sense/vtl-2-1-antlr-tools-ts/-/vtl-2-1-antlr-tools-ts-1.0.4.tgz#5823fd812da4a2116a8389462c25bd724d12129e"
   integrity sha512-X8RFDMEDLkYPmB5W/biyCK8o5AV4oRV6IbFg1HF2TBPZ8xscD/6jfibF0+FCcXSrWgso/Rwl+t6HlKQVXvofKA==
@@ -919,7 +919,7 @@ csstype@^3.2.2:
   resolved "https://registry.yarnpkg.com/csstype/-/csstype-3.2.3.tgz#ec48c0f3e993e50648c86da559e2610995cf989a"
   integrity sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==
 
-danfojs@1.1.2, danfojs@^1.1.2:
+danfojs@1.1.2:
   version "1.1.2"
   resolved "https://registry.yarnpkg.com/danfojs/-/danfojs-1.1.2.tgz#5e9c082bae64543a051bd573a7aa3f962da10186"
   integrity sha512-KakcRbOJyJcv68iRsbIMDEWly/fUiznr1HfOhtdWUdwfbp5uGidq9ow426Cf5EQH/Sp8q/lVbjGtWcxB17zvSg==
@@ -940,12 +940,10 @@ data-urls@^2.0.0:
     whatwg-mimetype "^2.3.0"
     whatwg-url "^8.0.0"
 
-date-fns@^2.27.0:
-  version "2.30.0"
-  resolved "https://registry.yarnpkg.com/date-fns/-/date-fns-2.30.0.tgz#f367e644839ff57894ec6ac480de40cae4b0f4d0"
-  integrity sha512-fnULvOpxnC5/Vg3NCiWelDsLiUc9bRwAPs/+LfTLNvetFCtCTN+yQz15C/fs4AwX1R9K5GLtLfn8QW+dWisaAw==
-  dependencies:
-    "@babel/runtime" "^7.21.0"
+date-fns@^4.4.0:
+  version "4.4.0"
+  resolved "https://registry.yarnpkg.com/date-fns/-/date-fns-4.4.0.tgz#806539edf45c616b2b76b5f78b88c56ed3c7e036"
+  integrity sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==
 
 debug@4, debug@^4.1.0, debug@^4.3.1, debug@^4.4.3:
   version "4.4.3"
@@ -1481,10 +1479,10 @@ querystringify@^2.1.1:
   resolved "https://registry.yarnpkg.com/querystringify/-/querystringify-2.2.0.tgz#3345941b4153cb9d082d8eee4cda2016a9aef7f6"
   integrity sha512-FIqgj2EUvTa7R50u0rGsyTftzjYmv/a3hO345bZNrqabNqjtgiDMgmo4mkUjd+nzU5oF3dClKqFIPUKybUyqoQ==
 
-rand-seed@^2.1.7:
-  version "2.1.7"
-  resolved "https://registry.yarnpkg.com/rand-seed/-/rand-seed-2.1.7.tgz#174e5c23b02bc071be07b58a740372923995e8b5"
-  integrity sha512-Yaz75D2fTWtIr69iDd+PGwtQkFkqOIMQZl+W8U3NMR6F2a1UEk2FmnQkNd6Z1eNtL96Z5nznw5PKYk1Z9m6lxw==
+rand-seed@^3.0.0:
+  version "3.0.0"
+  resolved "https://registry.yarnpkg.com/rand-seed/-/rand-seed-3.0.0.tgz#b828cb016869b5302405d4786f3ac4175aa57fb0"
+  integrity sha512-Zy8wnL6whyIAGOX2i9Mn1Orq3t9TNizGUk8euxamr60Z3PmspwFeT+vCZPcYMAR5nOztnAKPtVi3jt8EzmCB6g==
 
 react-dom@^19.2.0:
   version "19.3.0"
