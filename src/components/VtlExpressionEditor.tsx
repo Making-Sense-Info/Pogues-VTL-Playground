@@ -73,6 +73,7 @@ export default function VtlExpressionEditor({
       lineDecorationsWidth: 8,
       renderLineHighlight: "none" as const,
       fixedOverflowWidgets: true,
+      hover: { enabled: true, above: true },
       fontSize: 14,
       scrollBeyondLastLine: false,
       wordWrap: "on" as const,

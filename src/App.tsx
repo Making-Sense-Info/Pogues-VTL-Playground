@@ -4,7 +4,10 @@ import VtlExpressionEditor from "./components/VtlExpressionEditor";
 import { describeValue, parseBindingValue } from "./lib/bindings";
 import { formatResult, runSafely, type BindingInput, type RunMode } from "./lib/run";
 import { applyTheme, readTheme, type Theme } from "./lib/theme";
+import pkg from "../package.json";
 import "./App.css";
+
+const TREVAS_VERSION = pkg.dependencies["@inseefr/trevas"];
 
 type Row = BindingInput & { id: string };
 
@@ -86,7 +89,7 @@ export default function App() {
               Sombre
             </button>
           </div>
-          <div className="engine">@inseefr/trevas 1.1.1</div>
+          <div className="engine">@inseefr/trevas {TREVAS_VERSION}</div>
         </div>
       </header>
 

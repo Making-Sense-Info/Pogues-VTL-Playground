@@ -9,22 +9,24 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@inseefr/trevas": "1.1.1",
-    "@making-sense/antlr-editor": "^2.9.5",
-    "@making-sense/vtl-2-1-antlr-tools-ts": "1.0.4",
-    "@making-sense/vtl-2-1-monaco-tools-ts": "^1.0.2",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "@inseefr/trevas": "1.2.0",
+    "@making-sense/antlr-editor": "^2.10.2",
+    "@making-sense/antlr4ng": "^3.0.17",
+    "@making-sense/vtl-2-1-antlr-tools-ts": "^1.1.0",
+    "@making-sense/vtl-2-1-monaco-tools-ts": "^1.1.1",
+    "monaco-editor": "^0.56.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "resolutions": {
-    "@making-sense/vtl-2-1-antlr-tools-ts": "1.0.4",
-    "danfojs": "1.1.2"
+    "danfojs": "1.1.2",
+    "monaco-editor": "^0.56.0"
   },
   "devDependencies": {
-    "@types/react": "^19.2.2",
-    "@types/react-dom": "^19.2.2",
-    "@vitejs/plugin-react": "^5.1.0",
-    "typescript": "^5.9.3",
-    "vite": "^7.1.12"
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
   }
 }
